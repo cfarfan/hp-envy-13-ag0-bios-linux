@@ -1,0 +1,10 @@
+# Never commit HP firmware or extraction output
+out/
+*.exe
+*.bin
+*.sig
+*.s09
+*.s12
+*.s14
+*.efi
+*.sys
